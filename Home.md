@@ -76,3 +76,12 @@ transfer()
 ### 商家发起一笔退款
 
 refund()
+
+
+### 权限控制
+
+在./contracts/access/AccessController.sol中，我们对角色进行了分类，其中：
+
+管理员：是平台的管理员，可以指定商家和企业
+商家：有权限发起提现
+企业：有权限发起购买Coupon
