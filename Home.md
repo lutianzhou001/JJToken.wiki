@@ -80,6 +80,45 @@ refund()
 
 ### 权限控制
 
+在./contracts/access/Roles.sol中，我们对角色进行了分类，其中：
+
+#### 增加一个商店
+appendStore()  //只有管理员能操作
+
+#### 增加一个企业
+appendEnterprise() //只有管理员能操作
+
+#### 获取商店数量
+storesCount()  
+
+#### 获取企业数量
+enterprisesCount()  
+
+#### 获取某个商店
+veryStore() 
+
+#### 获取某个企业
+veryStore()
+
+#### 更新一个商店
+updateStore()
+
+#### 更新一个企业
+updateEnterprise()
+
+#### 删除一个商店
+deleteStore()
+
+#### 删除一个企业
+deleteEnterprise()
+
+
+
+
+
+
+
+
 _以下功能暂时被废弃_  
 
 在./contracts/access/AccessController.sol中，我们对角色进行了分类，其中：
